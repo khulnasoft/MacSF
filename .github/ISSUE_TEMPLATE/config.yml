@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  # - name: 🚀 Feature Request
+  #   url: https://github.com/khulnsoft/Macsf/discussions/new?category=general
+  #   about: Share ideas for new features
+  - name: ❓ Ask a Question
+    url: https://github.com/khulnsoft/Macsf/discussions/new?category=general
+    about: Ask the community for help
